@@ -14,6 +14,8 @@ This repository provides the code for the ICRA 2024 paper ["Multimodal Transform
   - [Contributing](#contributing)
   - [License](#license)
   - [Acknowledgements](#acknowledgements)
+  - [Repository information and contacts](#repository-information-and-contacts)
+  - [Citation](#citation)
 
 ## Introduction
 
@@ -46,7 +48,7 @@ Please follow the below instructions to setup the code in your environment.
 
 2. The spatio-temporal features extracted from video files should be obtained from the authors, [Spatial Features](https://github.com/colincsl/TemporalConvolutionalNetworks/tree/master). After obtaining the spatial features from the original authors, please place them inside this repository. Make sure the folder containing the data is named `SpatialCNN`. The train/test splits specifications can also be obtained from [this git repository](https://github.com/colincsl/TemporalConvolutionalNetworks/tree/master/splits). Download the splits folder, and place it inside the `SpatialCNN` folder, next to the data folder.
 
-3. To run the data preprocessing scripts, recognition and prediction pipelines you also need the video features extracted by a ResNet50 backbone, and instrument segmentation masks. Please contact us to obtain these features (cjh9fw@virginia.edu, ydq9ag@virginia.edu). After obtaining these, place them inside this repository with the original folder names.
+3. To run the data preprocessing scripts, recognition and prediction pipelines you also need the video features extracted by a ResNet50 backbone, and instrument segmentation masks. [Contact the maintainers](#repository-information-and-contacts) to request these features and masks. After obtaining these, place them inside this repository with the original folder names.
 
 In summary, all these data folders need to be present inside this repository to proceed with running pipelines:
   ```bash
@@ -118,7 +120,6 @@ python train_prediction.py
 
 Please feel free to improve the model, add features and use this for research purposes.
 
-If you have any questions, please feel free to reach out using the following email addresses (cjh9fw@virginia.edu, ydq9ag@virginia.edu)
 ## License
 
 The code for this project is made available to the public via the  [MIT License](https://opensource.org/licenses/MIT).
@@ -126,6 +127,15 @@ The code for this project is made available to the public via the  [MIT License]
 ## Acknowledgements
 
 Special Thanks to [Colin Lea](https://github.com/colincsl/TemporalConvolutionalNetworks/tree/master) for providing features for the dataset and inspiring further development in action segmentation. 
+
+## Repository information and contacts
+
+The [recognition models](models/recognition/) identify the current surgical gesture. The [prediction models](models/prediction/) use video and robot kinematics to forecast gestures and trajectories. Our [ICRA 2024 paper](https://doi.org/10.1109/ICRA57147.2024.10611048) describes both tasks.
+
+The co-first authors maintain this repository.
+
+- **Keshara Weerasinghe** — [cjh9fw@virginia.edu](mailto:cjh9fw@virginia.edu)
+- **Seyed Hamid Reza Roodabeh** — [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
 
 ## Citation
 If you find this dataset, model, or any of the features helpful in your research, please cite our paper. Proper citation helps the community and allows us to continue providing these resources.
